@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1670677450 source:d:\c projects\spaceinfo\main.c
+	<stdio.h>
+	"simpio.h"
+	"genlib.h"
+
+1670597318 source:d:\c projects\spaceinfo\selection.c
+
+1670442820 source:d:\c projects\spaceinfo\insert table.c
+
+1670599899 source:d:\c projects\spaceinfo\print_data.c
+
