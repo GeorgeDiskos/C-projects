@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1670748995 source:d:\c projects\basic functions with cars\main.c
+	"genlib.h"
+	"simpio.h"
+	<stdio.h>
+
