@@ -19,7 +19,7 @@ void names_input(*name1,*name2);
 }
 
 
-void names_input(char ,int *c2){
+void names_input(char *c1,char *c2){
 
 
 
