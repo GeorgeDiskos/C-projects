@@ -8,19 +8,25 @@ struct names{
 
 };
 
-void names_input(struct names *name1);
+void names_input(struct names name1,struct names name2,struct names name3,struct names name4);
+void print_names(struct names name1,struct names name2,struct names name3,struct names name4);
+
 
 int main(){
 
 
 struct names name1;
+struct names name2;
+struct names name3;
+struct names name4;
 
 
 
 
 
 //input names
-names_input(&name1);
+names_input(name1, name2, name3, name4);
+print_names(name1, name2, name3, name4);
 
 
 
@@ -30,38 +36,42 @@ names_input(&name1);
 
 }
 
-void names_input(struct names *name1){
+void names_input(struct names name1,struct names name2,struct names name3,struct names name4){
    int  i = 0;
 
     printf("enter the names\n");
-    printf("for stop insert press 'end'");
+
 
     for(i = 0 ; i < 1; i++){
         printf("give the %d st name: ",i+1);
-        scanf("%c",struct *name1[i]);
-        /*if(names[i] == "end"){
-            break;
-        }*/
+        scanf("%[^\n]%*c", name1.name);
+
     }
+
 
     for(i = 1 ; i < 2 ; i++){
         printf("give the %d nd name: ",i+1);
-        //scanf("%c",names[i]);
+        scanf("%[^\n]%*c", name2.name);
     }
 
 
-
-
+     for(i = 2 ; i < 3 ; i++){
+        printf("give the %d rd name: ",i+1);
+        scanf("%[^\n]%*c", name3.name);
     }
 
 
-/*void names_input(char *name1,char *name2){
-int i;
+     for(i = 3 ; i < 4  ; i++){
+        printf("give the %d th name: ",i+1);
+        scanf("%[^\n]%*c", name4.name);
+    }
 
-printf("give the first name");
-for(i=0 ; i<30; i++){
-    name1[i] = getchar();
 }
 
 
-}*/
+void print_names(struct names name1,struct names name2,struct names name3,struct names name4){
+
+    printf("%s\n",name1 );
+
+
+}
