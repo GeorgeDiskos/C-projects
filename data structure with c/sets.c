@@ -15,6 +15,8 @@ typedef int stoixeio_synolou;
 
 int main(){
 
+boolean boolean1;
+
 
 
 }
