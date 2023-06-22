@@ -1,90 +1,40 @@
 #include <stdio.h>
 #include "simpio.h"
 #include "genlib.h"
+#define currencyNameLength 15
+void convertToDollars(float euro);
 
-
-
-typedef struct{
-  char name[30];
-
-}names ;
-
-names names_input(names name1, names name2, names name3, names name4);
-void print_names( names name1, names name2, names name3, names name4);
 
 
 int main(){
 
+    float moneyAmount;
+    char typeOfOwnedCurrency[currencyNameLength];
 
-names name1;
-names name2;
-names name3;
-names name4;
+    printf("Give the type of currency you want to convert");
+    fgets(typeOfOwnedCurrency, currencyNameLength, stdin);
 
+    if(typeOfOwnedCurrency == 'eyro'){
 
+    }
 
-
-
-//input names
-
-names_input( name1, name2,  name3,  name4);
-print_names(  name1, name2, name3, name4);
+    printf("give the amount of euro you want to convert to dollars: ");
+    moneyAmount = GetReal();
 
 
+    //when i call a function from main i don't write and type of passing variable only the same variable
+    convertToDollars(moneyAmount);
 
- printf("%s\n",name1 );
-
-
-
-
+return 0;
 }
 
-names names_input(names name1, names name2, names name3, names name4){
-   int  i = 0;
+void convertToDollars(float euro){
 
-    printf("enter the names\n");
-
-
-    for(i = 0 ; i < 1; i++){
-        printf("give the %d st name: ",i+1);
-        scanf("%[^\n]%*c", names.name1);
-        printf("%s", names.name1);
-
-
-    }
-
-
-    for(i = 1 ; i < 2 ; i++){
-        printf("give the %d nd name: ",i+1);
-        scanf("%[^\n]%*c", name2.names);
-
-    }
-
-
-     for(i = 2 ; i < 3 ; i++){
-        printf("give the %d rd name: ",i+1);
-        scanf("%[^\n]%*c", name3.names);
-
-    }
-
-
-     for(i = 3 ; i < 4  ; i++){
-        printf("give the %d th name: ",i+1);
-        scanf("%[^\n]%*c", name4.name);
-
-    }
-
-    return (name1);
-    return (name2);
-    return (name3);
-    return (name4);
-
+    float usd;
+    usd = euro * 1.37;
+    printf("%.2f Euros - %.2f USD\n", euro, usd);
+return;
 }
 
 
-void print_names( names name1, names name2, names name3, names name4){
 
-    printf("%s\n",names.name1 );
-
-
-}
