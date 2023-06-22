@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include "simpio.h"
 #include "genlib.h"
-#include <string.h>
+
 
 
 typedef struct{
@@ -47,7 +47,7 @@ names names_input(names name1, names name2, names name3, names name4){
 
     for(i = 0 ; i < 1; i++){
         printf("give the %d st name: ",i+1);
-        scanf("%[^\n]%*c", name1.names);
+        scanf("%[^\n]%*c", names.name1);
         printf("%s", names.name1);
 
 
