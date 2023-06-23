@@ -1,8 +1,10 @@
 #include <stdio.h>
 #include "simpio.h"
 #include "genlib.h"
+#include "string.h"
+
 #define currencyNameLength 15
-void convertToDollars(float euro);
+
 
 
 
@@ -10,31 +12,52 @@ int main(){
 
     float moneyAmount;
     char typeOfOwnedCurrency[currencyNameLength];
+    char typeOfconvertedCurrency[currencyNameLength];
 
-    printf("Give the type of currency you want to convert");
-    fgets(typeOfOwnedCurrency, currencyNameLength, stdin);
+    printf("Give the type of currency you want to convert: ");
+    scanf("%s",typeOfOwnedCurrency);
 
-    if(typeOfOwnedCurrency == 'eyro'){
+   if(strcmp(typeOfOwnedCurrency,"euro")==0){
+        printf("give the type of currency\nthat you want to convert your money: ");
+        scanf("%s",typeOfconvertedCurrency);
 
-    }
+        if(strcmp(typeOfconvertedCurrency,"dollar")==0){
+            //call euro to dollar function
+        } else if(strcmp(typeOfconvertedCurrency,"gien")==0){
+            //call euro to gien function
+        } else if(strcmp(typeOfconvertedCurrency,"pound")==0){
+            //call euro to pound function
+        }
+   }else if (strcmp(typeOfOwnedCurrency,"dollar")==0){
+         printf("give the type of currency\nthat you want to convert your money: ");
+         scanf("%s",typeOfconvertedCurrency);
 
-    printf("give the amount of euro you want to convert to dollars: ");
-    moneyAmount = GetReal();
+         if(strcmp(typeOfconvertedCurrency,"euro")==0){
+            //call dollar to euro function
+         } else if(strcmp(typeOfconvertedCurrency,"gien")==0){
+            //call dollar to gien function
+         } else if(strcmp(typeOfconvertedCurrency,"pound")==0){
+            //call dollar to pound function
+         }
+   }else if(strcmp(typeOfOwnedCurrency,"gien")==0){
+        printf("give the type of currency\nthat you want to convert your money: ");
+         scanf("%s",typeOfconvertedCurrency);
+
+         if(strcmp(typeOfconvertedCurrency,"euro")==0){
+            //call gien to euro function
+         } else if()
 
 
-    //when i call a function from main i don't write and type of passing variable only the same variable
-    convertToDollars(moneyAmount);
+
+   }
+
+
+
+
 
 return 0;
 }
 
-void convertToDollars(float euro){
-
-    float usd;
-    usd = euro * 1.37;
-    printf("%.2f Euros - %.2f USD\n", euro, usd);
-return;
-}
 
 
 
