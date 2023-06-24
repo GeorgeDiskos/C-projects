@@ -9,6 +9,12 @@ void EuroToDollar();
 void EuroToGien();
 void EuroToPound();
 
+void DollarToEuro();
+void DollarToGein();
+void DollarToPound();
+
+void GienToEuro();
+
 int main(){
 
     char typeOfOwnedCurrency[currencyNameLength];
@@ -37,10 +43,13 @@ int main(){
 
          if (strcmp(typeOfconvertedCurrency,"euro")==0){
             //call dollar to euro function
+            DollarToEuro();
          } else if (strcmp(typeOfconvertedCurrency,"gien")==0){
             //call dollar to gien function
+            DollarToGein();
          } else if (strcmp(typeOfconvertedCurrency,"pound")==0){
             //call dollar to pound function
+            DollarToPound();
          }
    }else if (strcmp(typeOfOwnedCurrency,"gien")==0){
         printf("give the type of currency\nthat you want to convert your money: ");
@@ -48,6 +57,7 @@ int main(){
 
          if (strcmp(typeOfconvertedCurrency,"euro")==0){
             //call gien to euro function
+            GienToEuro();
          } else if (strcmp(typeOfconvertedCurrency,"dollar")==0){
             //call gien to dollar function
          }else if (strcmp(typeOfconvertedCurrency,"pound")==0){
@@ -67,7 +77,7 @@ int main(){
    }
 return 0;
 }
-
+// -------------  EUROS  -----------------
 void EuroToDollar(){
     float euro;
     float dollar;
@@ -97,6 +107,44 @@ void EuroToPound(){
      pound = 0.86 * euro;
      printf("%.2f euros = %.2f pounds",euro,pound);
 }
+//--------------  DOLLARS  ----------------
+void DollarToEuro(){
+    float dollar;
+    float euro;
+
+     printf("give the amount of dollars you want to convert to euros: ");
+     scanf("%f",&dollar);
+     euro = 0.91 * dollar;
+     printf("%.2f dollars = %.2f euros",dollar,euro);
+}
+
+void DollarToGein(){
+    float dollar;
+    float gien;
+
+    printf("give the amount of dollars you want to convert to gien: ");
+    scanf("%f",&dollar);
+    gien = 143.7 * dollar;
+    printf("%.2f dollars = %.2f giens",dollar,gien);
+}
+
+void DollarToPound(){
+    float dollar;
+    float pound;
+
+    printf("give the amount of dollars you want to convert to pounds: ");
+    scanf("%f",&dollar);
+    pound = 0.79 * dollar;
+    printf("%.2f dollars = %.2f pounds",dollar,pound);
+}
+//--------------  GIEN  --------------------
+void GienToEuro(){
+    float gien;
+    float euro;
+
+
+}
+
 
 
 
