@@ -15,6 +15,6 @@ int main(){
     for(i=0; str[i]!=0; ++i){
        total = total +1;
     }
- printf("\n the lenght of the string is: %d", total);
+ printf("\nThe lenght of the string is: %d characters", total);
 
 }
