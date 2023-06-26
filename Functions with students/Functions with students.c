@@ -9,20 +9,19 @@
 void inputStudentsGrades(int *grades);
 int greaterGrade(int *grades);
 int main(){
-    int grades[amountOfStudents];
+    int grades[amountOfStudents], *pgrades;
     int i = 0;
     int bestGrade;
 
-    inputStudentsGrades(&grades);
-    bestGrade = greaterGrade(&grades);
-
+    inputStudentsGrades();
+    pgrades = &grades;
 
   do{
      printf("%d\n",grades[i]);
      i += 1;
   }while(i<15);
 
-printf("the greater grade is: %d", bestGrade);
+printf("the greater grade is: %d", greaterGrade(&grades));
 
     return 0;
     }
@@ -36,16 +35,16 @@ for(i = 0 ; i < 15; i++){
 }
 
 int greaterGrade(int *grades){
-    int greaterItem = 0;
-    int returnigItem;
+
+    int returnigItem = 0;
     int i = 0;
 
     for(i = 0; i < 15; i++){
-        if(&grades[i]>greaterItem){
-            greaterItem = &grades[i];
+        if(&grades[i]>returnigItem){
+                returnigItem = &grades[i];
         }
     }
 
 
-return greaterItem;
+return returnigItem;
 }
