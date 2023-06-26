@@ -4,32 +4,48 @@
 #include "string.h"
 
 #define amountOfStudents 15
-#define maxCharacters 30
 
-void inputStudentsNames(char *names);
+
+void inputStudentsGrades(int *grades);
+int greaterGrade(int *grades);
 int main(){
-    char names[amountOfStudents][maxCharacters];
+    int grades[amountOfStudents];
     int i = 0;
-    int j = 0;
-    inputStudentsNames(&names);
+    int bestGrade;
 
-    for(i = 0 ; i < amountOfStudents;){
-        for(j = 0 ; j < maxCharacters;){
-            printf("%s",names[i][j]);
+    inputStudentsGrades(&grades);
+    bestGrade = greaterGrade(&grades);
+
+
+  do{
+     printf("%d\n",grades[i]);
+     i += 1;
+  }while(i<15);
+
+printf("the greater grade is: %d", bestGrade);
+
+    return 0;
+    }
+
+void inputStudentsGrades(int *grades){
+int i = 0;
+for(i = 0 ; i < 15; i++){
+    printf("give the %d grade: ",i+1);
+    scanf("%d",&grades[i]);
+}
+}
+
+int greaterGrade(int *grades){
+    int greaterItem = 0;
+    int returnigItem;
+    int i = 0;
+
+    for(i = 0; i < 15; i++){
+        if(&grades[i]>greaterItem){
+            greaterItem = &grades[i];
         }
     }
 
 
-return 0;
-}
-
-
-void inputStudentsNames(char *names){
-int i = 0;
-for(i = 0 ; i < 15; i++){
-    printf("give the %d name: ",i+1);
-    scanf("%s",&names[i]);
-
-}
-
+return greaterItem;
 }
