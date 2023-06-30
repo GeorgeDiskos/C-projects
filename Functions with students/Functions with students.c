@@ -3,34 +3,36 @@
 #include "genlib.h"
 #include "string.h"
 
-#define amountOfStudents 15
 
+#define amountOfStudents 15
 
 void inputStudentsGrades(int *grades);
 int greaterGrade(int *grades);
 int main(){
-    int grades[amountOfStudents], *pgrades;
+    int grades[amountOfStudents];
     int i = 0;
     int bestGrade;
 
-    inputStudentsGrades();
-    pgrades = &grades;
+
+
+    inputStudentsGrades(grades);
+
 
   do{
      printf("%d\n",grades[i]);
      i += 1;
   }while(i<15);
 
-printf("the greater grade is: %d", greaterGrade(&grades));
+
 
     return 0;
     }
 
 void inputStudentsGrades(int *grades){
 int i = 0;
-for(i = 0 ; i < 15; i++){
+for(i = 0 ; i < amountOfStudents; i++){
     printf("give the %d grade: ",i+1);
-    scanf("%d",&grades[i]);
+    scanf("%d",grades[i]);
 }
 }
 
