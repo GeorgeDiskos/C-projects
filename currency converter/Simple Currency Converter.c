@@ -30,7 +30,7 @@ int main(){
     scanf("%s",typeOfOwnedCurrency);
 
    if (strcmp(typeOfOwnedCurrency,"euro")==0){
-        printf("give the type of currency\nthat you want to convert your money: ");
+        printf("give the type of currency that you want to convert your money: ");
         scanf("%s",typeOfconvertedCurrency);
 
         if (strcmp(typeOfconvertedCurrency,"dollar")==0){
