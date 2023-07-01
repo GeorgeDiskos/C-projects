@@ -18,8 +18,9 @@ void InputData(char *namesOfStudents, int arrayLen, int *grades){
 
     for(int i = 0; i< arrayLen; i++){
         printf("Give the %d name: ", i+1);
-        scanf("%s",*(namesOfStudents + i));
-        printf("Give %s's grade:", *(namesOfStudents + i));
+        scanf("%s", namesOfStudents[i]);
+
+        printf("Give %s's grade:", *(namesOfStudents + i) );
         *(grades + i) = GetInteger();
     }
 }
