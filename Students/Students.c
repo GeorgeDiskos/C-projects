@@ -4,6 +4,8 @@
 #include "string.h"
 
 void InputData(char *namesOfStudents, int arraylen, int  *grades);
+
+
 int main(){
     int arrayLen = 5;
     char namesOfStudents[arrayLen];
