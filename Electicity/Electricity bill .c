@@ -10,7 +10,6 @@ void VATCalc(int *fixed, long *clear_price_consumption, float *VAT);
 void totalAmount(int *fixed, long *clear_price_consumption, float *VAT, float *totalMoney);
 void printData(long *power_consumption,long *clear_price_consumption, int *fixed, float *VAT, float *totalMoney);
 
-
 int main(){
 
     int type;
