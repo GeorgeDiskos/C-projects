@@ -4,8 +4,8 @@
 #include "genlib.h"
 
 
-void profitCalc(double purchaseAmount, float profitRate);
-void incomeamount();
+float profitCalc(double purchaseAmount, float profitRate);
+void incomeamount(double purchaseAmount,float Profit);
 
 int main(){
 
@@ -13,21 +13,38 @@ int main(){
     double saleAmount;
     float profitRate;
 
-    profitCalc(purchaseAmount, profitRate);
+  printf("give the price: ");
+  purchaseAmount = GetReal();
+  float Profit = profitCalc(purchaseAmount, profitRate);
+
+
+
+  incomeamount(purchaseAmount, Profit);
 
 
 }
 
 
-void profitCalc(double purchaseAmount, float profitRate){
-        printf("give the price: ");
-        purchaseAmount = GetReal();
+float profitCalc(double purchaseAmount, float profitRate){
+
 
         printf("Give the profit rate: ");
         scanf("%f", &profitRate);
 
         float profit =  purchaseAmount * profitRate;
 
-        printf("The profit is: %.2f",profit);
+        printf("The profit is: %.3f\n",profit);
+
+        return profit;
+}
+
+
+void incomeamount(double purchaseAmount,float Profit){
+
+
+
+printf("The total amount is: %.3f", purchaseAmount + Profit);
+
+
 
 }
