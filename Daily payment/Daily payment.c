@@ -18,7 +18,19 @@ int main(){
     printf("Give the rate of tax: ");
     wageTax = GetReal();
 
+    float clearIncome;
+    float tax;
     float totalIncome;
+
+    clearIncome = hoursOfWork * hourlyWage;
+    tax = clearIncome * wageTax;
+    totalIncome = clearIncome + tax;
+
+    printf("The total Income is: %.2lf\n", totalIncome);
+    printf("The tax is: %.2lf\n", tax);
+    printf("The clear Income is: %.2f\n", clearIncome);
+
+
 
 
 }
