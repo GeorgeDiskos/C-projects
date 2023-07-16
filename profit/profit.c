@@ -41,10 +41,6 @@ float profitCalc(double purchaseAmount, float profitRate){
 
 void incomeamount(double purchaseAmount,float Profit){
 
-
-
 printf("The total amount is: %.3f", purchaseAmount + Profit);
-
-
 
 }
