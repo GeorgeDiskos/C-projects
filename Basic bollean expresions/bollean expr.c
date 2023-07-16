@@ -20,11 +20,29 @@ int main(){
     printf("Give A: ");
     A = GetInteger();
 
+    while(A != 1 && A != 0){
+        printf("---Allowed only 0 and 1---\n");
+        printf("Give A: ");
+        A = GetInteger();
+    }
+
     printf("Give B: ");
     B = GetInteger();
 
+    while(B != 1 && B != 0){
+        printf("---Allowed only 0 and 1---\n");
+        printf("Give B: ");
+        B = GetInteger();
+    }
+
     printf("Give C: ");
     C = GetInteger();
+
+    while(C != 1 && C != 0){
+        printf("---Allowed only 0 and 1---\n");
+        printf("Give C: ");
+        C = GetInteger();
+    }
 
     calcResults(&A, &B, &C, &result1, &result2);
 }
