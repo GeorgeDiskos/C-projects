@@ -3,7 +3,6 @@
 #include "simpio.h"
 #include "genlib.h"
 
-
 float profitCalc(double purchaseAmount, float profitRate);
 void incomeamount(double purchaseAmount,float Profit);
 
@@ -17,16 +16,11 @@ int main(){
   purchaseAmount = GetReal();
   float Profit = profitCalc(purchaseAmount, profitRate);
 
-
-
   incomeamount(purchaseAmount, Profit);
-
 
 }
 
-
 float profitCalc(double purchaseAmount, float profitRate){
-
 
         printf("Give the profit rate: ");
         scanf("%f", &profitRate);
@@ -37,7 +31,6 @@ float profitCalc(double purchaseAmount, float profitRate){
 
         return profit;
 }
-
 
 void incomeamount(double purchaseAmount,float Profit){
 
