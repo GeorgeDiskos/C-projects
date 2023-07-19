@@ -32,9 +32,9 @@ void ReadData(double *temperature,char *cityName, int *population){
     printf("Give the name of the city: ");
     scanf("%s", cityName);
     printf("Give the population: ");
-    scanf("%d", &population);
+    scanf("%d", population);
     printf("Give the temperature: ");
-    scanf("%lf", &temperature);
+    scanf("%lf", temperature);
     printf("%lf\n", temperature);
 }
 
@@ -42,7 +42,10 @@ void compaire(double *temperature,char *cityName, int *population, double *great
 
 
 
-    printf("%.1f\n", temperature);
+
+    printf("%s\n", cityName);
+    printf("%lf\n", &temperature);
+    printf("%d\n", &population);
 
 
 }
