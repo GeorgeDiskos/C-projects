@@ -40,15 +40,9 @@ void ReadData(double *temperature,char *cityName, int *population){
 
 void compaire(double *temperature,char *cityName, int *population, double *greaterTemperature){
 
-    *greaterTemperature = 0;
 
-    if(*population > 10000){
-        if(*greaterTemperature < *temperature){
-            *greaterTemperature = *temperature;
-        }
-    }
 
-    printf("%.1lf\n", temperature);
+    printf("%.1f\n", temperature);
 
 
 }
