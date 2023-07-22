@@ -3,11 +3,11 @@
 #include "simpio.h"
 #include "genlib.h"
 
-//#define NAMELENGHT 50
+
  int NAMELENGHT = 50;
 
-void ReadData(double *temperature,char *cityName, int *population);
-void compaire(double *temperature,char *cityName, int *population, double *gteaterTemperature);
+void ReadData(double *temperature, char *cityName, int *population);
+void Compair(double *temperature, int *population);
 
 int main(){
 
@@ -21,10 +21,11 @@ int main(){
     printf("Give the number of the cities: ");
     amountOfCities = GetInteger();
 
-    for(int i = 0; i < amountOfCities; i++){
-        ReadData(&temperature, cityName, &population);
-        compaire(&temperature, cityName, &population, &greaterTemperature);
-    }
+
+        ReadData(*temperature, *cityName, *population);
+        Compair(&temperature,&population);
+
+
 }
 
 void ReadData(double *temperature,char *cityName, int *population){
@@ -32,20 +33,17 @@ void ReadData(double *temperature,char *cityName, int *population){
     printf("Give the name of the city: ");
     scanf("%s", cityName);
     printf("Give the population: ");
-    scanf("%d", population);
+    scanf("%d", &population);
     printf("Give the temperature: ");
-    scanf("%lf", temperature);
+    scanf("%lf", &temperature);
+
+    printf("%d\n", population);
     printf("%lf\n", temperature);
 }
 
-void compaire(double *temperature,char *cityName, int *population, double *greaterTemperature){
+void Compair(double *temperature, int *population){
 
-
-
-
-    printf("%s\n", cityName);
-    printf("%lf\n", &temperature);
-    printf("%d\n", &population);
-
+    printf("%d\n", *population);
+    printf("%.1lf", *temperature);
 
 }
