@@ -6,6 +6,14 @@
 void menu(int *choice);
 void displayset(typos_synolou set);
 
+
+
+
+
+
+
+
+
 int main()
 {
     stoixeio_synolou AnItem;
