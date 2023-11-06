@@ -7,9 +7,22 @@
 #define DAY 7
 #define IMPORTANCE 4
 
+struct tskT{
+tid[TASKS];
+payment[TASKS];
+taskDesc[TASKS][8];
+delay;
+};
+
 int calculate_delay(int a, double b);
+void fillTaskArray(struct tskT mytasks, int a, float b, int c, char d);
 
 int main(){
+
+int id;
+float paymnt;
+int typeOfTask;
+char description;
 
 int tid[TASKS] = {11,12,24,32,43};
 float payment[TASKS] = {121.3,111.3,231.2,223.2,212.4};
@@ -17,6 +30,8 @@ int type[TASKS] = {2,1,3,4,1};
 char taskDesc[TASKS][8] = {"task1","task2","task3","task4","task5"};
 
 int delay = 0;
+
+struct tskT mytasks[150];
 
 
 
@@ -28,22 +43,15 @@ int calendar [IMPORTANCE][DAY] = {
 
 int i=0;
 int j = 0;
-for(i = 0; i < 5;){
 
-  delay = calulate_delay(type[i], payment[i]);
-    printf("Task ");
-  for(j = 0; j < 8;){
-    printf("%c", taskDesc[i][j]);
-  }
-
-  printf("type %d, payment %.2f  delay %d",type[i], payment[i], delay);
-
-
-
+for (i = 0; i < TASKS; i++) {
+		printf("Task %s, type %d, payment %.2f, delay %d\n", taskDesc[i], type[i], payment[i], calculate_delay(type[i], payment[i]));
+	}
+	return (0);
 }
 
-return 0;
-}
+
+
 
 int calculate_delay(int a, double b){
 if (a == 1 && b > 200){
@@ -55,3 +63,10 @@ if (a == 1 && b > 200){
 }
 
 }
+
+void fillTaskArray(struct tskT mytasks, int a, float b, int c, char d){
+
+mytasks.tid.add = a;
+
+}
+
