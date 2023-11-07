@@ -15,7 +15,7 @@ delay;
 };
 
 int calculate_delay(int a, double b);
-void fillTaskArray(struct tskT mytasks, int a, float b, int c, char d);
+void fillTaskArray(struct tskT mytasks, int a, float b, int c, char d, int i);
 
 int main(){
 
@@ -46,6 +46,7 @@ int j = 0;
 
 for (i = 0; i < TASKS; i++) {
 		printf("Task %s, type %d, payment %.2f, delay %d\n", taskDesc[i], type[i], payment[i], calculate_delay(type[i], payment[i]));
+		fillTaskArray(mytasks, a, b, c, d, i);
 	}
 	return (0);
 }
@@ -64,11 +65,12 @@ if (a == 1 && b > 200){
 
 }
 
-void fillTaskArray(struct tskT mytasks, int a, float b, int c, char d){
+void fillTaskArray(struct tskT mytasks, int a, float b, int c, char d, int i){
 
 mytasks.tid = a;
 mytasks.playment = b;
-mytasks.type =
+mytasks.type = c;
+mytasks.taskDesc = d;
 
 
 
