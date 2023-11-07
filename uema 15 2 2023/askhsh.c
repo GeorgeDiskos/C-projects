@@ -66,7 +66,11 @@ if (a == 1 && b > 200){
 
 void fillTaskArray(struct tskT mytasks, int a, float b, int c, char d){
 
-mytasks.tid.add = a;
+mytasks.tid = a;
+mytasks.playment = b;
+mytasks.type =
+
+
 
 }
 
