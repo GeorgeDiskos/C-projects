@@ -3,11 +3,13 @@
 
 void populate(int *t, int size);
 void printArr(int *t, int size);
+void checkArray(int *t, int *lt, int size, int sizeLocationTable,int *givenNumber);
 
 int main() {
     int table[50];
     int x;
-   // int px = &x;
+    int locationsTable[50];
+
 
     populate(table, 50);
     printArr(table, 50);
@@ -19,6 +21,8 @@ int main() {
         printf("Give a number from 0 to 9: ");
         scanf("%d", &x);
     }
+
+    checkArray(table, locationsTable, 50, 50, &x);
 
     return 0;
 }
@@ -34,4 +38,13 @@ void printArr(int *t, int size) {
         printf("%d \t", *(t + i));
     }
     printf("\n");
+}
+
+void checkArray(int *t, int *lt, int size, int sizeLocationTable, int *givenNumber){
+    for(int i = 0; i < size; i++){
+        if(*(t+i) == *givenNumber){
+            &(*(t+i)) = *(lt+i);
+        }
+    }
+
 }
