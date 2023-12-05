@@ -29,7 +29,7 @@ void GiveValues(int *id, int size, double *prices) {
 
 void Cheapest(int size, int *id, double *prices, double *cheapShortedtable) {
     for (int j = 0; j < size; j++) {
-        double min = 1000;  // Reset min for each iteration
+        double min = 1000;
         int loc = 0;
 
         for (int i = 0; i < size; i++) {
