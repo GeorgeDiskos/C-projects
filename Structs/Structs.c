@@ -23,14 +23,17 @@ int main(){
 
     car c1;
 
-    printf("read all car values");
+    printf("this function reads all values of a struct from the user \n");
     ReadCarValues(&c1);
 }
 
+//read values from the user
+//basic input for structs
 void ReadCarValues(car *c){
 
     printf("give price: ");
-    scanf("%f", &(c->price));
+    //the way of numbers input scanf("%f", &(c->price))
+   scanf("%f", &(c->price));
 
     printf("give hp: ");
     scanf("%f", &(c->hp));
@@ -38,8 +41,17 @@ void ReadCarValues(car *c){
     printf("give cubism: ");
     scanf("%f", &(c->cubism));
 
-    printf("give last kteo: ");gets(c->kteo);
+    // this is the way of characters input gets(c->kteo)
+    printf("give last kteo: ");
+    scanf("%c", &(c->kteo));
 
-    printf("");
+    printf("give marka: ");//gets(c->marka);
+    scanf("%c", &(c->marka));
+
+    printf("give model: ");//gets(c->montelo);
+    scanf("%c", &(c->montelo));
+
+    printf("give color: ");//gets(c->color);
+    scanf("%c", &(c->color));
 
 }
