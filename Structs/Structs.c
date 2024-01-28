@@ -42,16 +42,12 @@ void ReadCarValues(car *c){
     scanf("%f", &(c->cubism));
 
     // this is the way of characters input gets(c->kteo)
-    printf("give last kteo: ");
-    scanf("%c", &(c->kteo));
 
-    printf("give marka: ");//gets(c->marka);
-    scanf("%c", &(c->marka));
+    while(getchar() != '\n');
+    printf("kteo:");gets((*c).kteo);
+    printf("marka:");gets((*c).marka);
+    printf("montelo:");gets((*c).montelo);
+    printf("xroma:");gets((*c).color);
 
-    printf("give model: ");//gets(c->montelo);
-    scanf("%c", &(c->montelo));
-
-    printf("give color: ");//gets(c->color);
-    scanf("%c", &(c->color));
 
 }
