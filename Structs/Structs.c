@@ -17,11 +17,14 @@ typedef struct{
 
 }car;
 
+
+
 void ReadCarValues(car *c);
 
 int main(){
 
     car c1;
+
 
     printf("this function reads all values of a struct from the user \n");
     ReadCarValues(&c1);
@@ -41,7 +44,7 @@ void ReadCarValues(car *c){
     printf("give cubism: ");
     scanf("%f", &(c->cubism));
 
-    // this is the way of characters input gets(c->kteo)
+    // this is the way of characters input gets((*c).kteo)
 
     while(getchar() != '\n');
     printf("kteo:");gets((*c).kteo);
