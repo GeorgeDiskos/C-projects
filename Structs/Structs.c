@@ -47,10 +47,14 @@ void ReadCarValues(car *c){
     // this is the way of characters input gets((*c).kteo)
 
     while(getchar() != '\n');
-    printf("kteo:");gets((*c).kteo);
-    printf("marka:");gets((*c).marka);
-    printf("montelo:");gets((*c).montelo);
-    printf("xroma:");gets((*c).color);
+    printf("kteo:");
+    gets((*c).kteo);
+    printf("marka:");
+    gets((*c).marka);
+    printf("montelo:");
+    gets((*c).montelo);
+    printf("xroma:");
+    gets((*c).color);
 
 
 }
