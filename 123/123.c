@@ -106,4 +106,4 @@ void readInput(patientT table[100], int *length){
     }
 
     fclose(infile);
-}
+}r
