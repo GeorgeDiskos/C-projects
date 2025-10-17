@@ -1,7 +1,6 @@
 #include <stdlib.h>
 #include <stdio.h>
-#include "simpio.h"
-#include "genlib.h"
+
 
 void calcResults(int *A,int *B,int *C, int *result1, int *result2);
 void printResults(int *result1,int *result2);
