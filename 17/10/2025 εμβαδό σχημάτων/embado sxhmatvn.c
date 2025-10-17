@@ -12,7 +12,7 @@ void embado_trigonou();
 
 int main(){
    int choice;
-   
+
    do{
    menu();
 
@@ -33,7 +33,7 @@ int main(){
     break;
     case 4:
     printf("Exodos");
-    
+
    }
 
 }while(choice != 4);
@@ -41,50 +41,52 @@ int main(){
 }
 
 void menu(){
-    
-    printf("Choose the shape to calculate area:\n");
-    printf("1. Rectangle\n");
-    printf("2. Circle\n");
-    printf("3. Triangle\n");
-    printf("4. Exit\n");
-    printf("Enter your choice: ");  
+
+    printf("Epilexe ena sxhma:\n");
+    printf("1. Parallhlogramo\n");
+    printf("2. Kyklos\n");
+    printf("3. Trigvno\n");
+    printf("4. Exodos\n");
+    printf("---->");
 }
 
 void embado_parallhlogramo(){
     double lenght;
     double width;
 
-    printf("Dwse mhkow: ");
+    printf("Dwse mhkow se cm: ");
     scanf("%lf", &lenght);
 
-    printf("Dwse platos: ");
+    printf("Dwse platos se cm: ");
     scanf("%lf",&width);
 
     if(width == lenght){
-        printf("To embado toy tetragwnou: %.2lf", width * lenght);
+        printf("To embado toy tetragwnou: %.2lf cm^2\n", width * lenght);
     }else{
-        printf("To embado toy parallhlogrmoy: %.2lf", width * lenght);
+        printf("To embado toy parallhlogrmoy: %.2lf cm^2\n", width * lenght);
     }
 }
 
 void embado_kykloy(){
     double r;
-    printf("Dwse thn aktina toy kykloy: ");
+
+
+    printf("Dwse thn aktina toy kykloy se cm: ");
     scanf("%lf", &r);
 
     double embado =  PI * pow(r,2.0);
-    printf("To embado toy kykloy einai: %.2lf ",embado);
+    printf("To embado toy kykloy einai: %.2lf cm^2\n",embado);
 }
 
 void embado_trigonou(){
     double base;
     double height;
 
-    printf("Dwse to ypsos: ");
+    printf("Dwse to ypsos se cm: ");
     scanf("%lf", &height);
-    
-    printf("Dwse th bash: ");
+
+    printf("Dwse th bash se cm: ");
     scanf("%lf", &base);
 
-    printf("To εμβαδό του τριγώνου είναι: %.2lf", (base * height)/2);
+    printf("To embado toy trigvnou einai: %.2lf", (base * height)/2);
 }
