@@ -12,7 +12,8 @@ void embado_parallhlogramo();
 void embado_kykloy();
 void embado_trigonou();
 double thetikes_pleures(char *input_message);
-
+void dekadikoi_se_akeraious(double *a);
+void format_print(double *a);
 
 int main(){
    int choice;
@@ -57,100 +58,79 @@ void menu(){// απλη εμφανιση του
 void embado_parallhlogramo(){
     double lenght;
     double width;
+    double embado;
 
-    /*do{
-    printf("\n");
-    printf("Dwse mhkow se cm: ");
-    scanf("%lf", &lenght);
-
-    if(lenght <= 0){
-         printf("!!!  To mhkos prepei na einai thetikos arithmos  !!!\n");
-   }
-    }while(lenght <= 0);*/
-
-     lenght = thetikes_pleures("Dwse to mhkos: ");
-
-    /*do{
-    printf("Dwse platos se cm: ");
-    scanf("%lf",&width);
-
-    if(width <= 0){
-         printf("!!!  To platos prepei na einai thetikos arithmos  !!!\n");
-    }
-    }while(width <= 0);*/
-
-
+    lenght = thetikes_pleures("Dwse to mhkos: ");
     width = thetikes_pleures("Dwse to platos: ");
 
+    embado = width * lenght;
+
     if(width == lenght){
-        printf("To embado toy tetragwnou: %.2lf cm^2\n", width * lenght);
+        printf("To embado toy tetragwnou: ");
+        format_print(&embado);
     }else{
-        printf("To embado toy parallhlogrmoy: %.2lf cm^2\n", width * lenght);
+        printf("To embado toy parallhlogrmoy: ");
+        format_print(&embado);
     }
 }
 
 void embado_kykloy(){
     double r;
 
-    /*do{
-    printf("\n");
-    printf("Dwse thn aktina toy kykloy se cm: ");
-    scanf("%lf", &r);
-
-    if(r <= 0){
-        printf("!!!  H aktina prepei na einai thetikos arithmos  !!!\n");
-    }
-    }while(r <= 0);*/
-
     r = thetikes_pleures("Dwse thn aktina: ");
 
     double embado =  PI * pow(r,2.0);
-    printf("To embado toy kykloy einai: %.2lf cm^2\n",embado);
+
+        printf("To embado toy kykloy einai: ");
+        format_print(&embado);
 }
 
 void embado_trigonou(){
     double base;
     double height;
-
-    /*do{
-        printf("\n");
-        printf("Dwse to ypsos se cm: ");
-        scanf("%lf", &height);
-
-        if(height <=0){
-        printf("!!!  To ypsos prepei na einai thetikos arithmos  !!!\n");
-        }
-    }while(height <= 0);*/
+    double embado;
 
     base = thetikes_pleures("Dwse thn bash toy trigwnou:");
-
-    /*do{
-    printf("Dwse th bash se cm: ");
-    scanf("%lf", &base);
-
-    if(base <=0){
-        printf("!!!  H basi tou trigonoy prepei na einai thetikos arithmos  !!!\n");
-    }
-    }while(base <= 0);*/
-
     height = thetikes_pleures("Dwse to ypsos tou trigwnou: ");
 
-    printf("To embado toy trigvnou einai: %.2lf\n", (base * height)/2);
+    embado = (base * height)/2;
+
+    printf("To embado toy trigvnou einai: ");
+    format_print(&embado);
 }
 
 double thetikes_pleures(char *input_message){// sthn ypografh kai sthn dhlvsh thelei pointer
     double pleura;
     do{
-    printf("%s", input_message);// sto print de thelei pointer(*) mono thn timh
-    scanf("%lf", &pleura);
+        printf("%s", input_message);// sto print de thelei pointer(*) mono thn timh gia ta strings
+        scanf("%lf", &pleura);
 
-    if(pleura <= 0){
-        printf("h pleura prepei na einai thetikh\n");
+        if(pleura <= 0){
+            printf("h pleura prepei na einai thetikh\n");
     }
     }while(pleura <= 0);
 
     return pleura;
 
+}
+
+void dekadikoi_se_akeraious(double *a){
+
+    int akeraio_meros = floor(*a);
+    double dekadiko_meros = *a - akeraio_meros;
+
+    if(dekadiko_meros == 0.0){
+        *a = (int)*a;
+    }
+}
+
+void format_print(double *a){
+
+    if (*a == (int)*a) {
+        printf("%d cm^2\n", (int)*a);
+    } else {
+        printf("%.2lf cm^2\n", *a);
+    }
 }
 
 
