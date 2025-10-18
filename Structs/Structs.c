@@ -1,60 +1,37 @@
 #include <stdio.h>
 #include <string.h>
 #include <ctype.h>
+#include <stdbool.h>
+
+#define MAX_TABLE_LENGHT 50
+
+struct tetragwno{
+
+char name[MAX_TABLE_LENGHT];
+double mhkos;
+double platos;
+double embado;
+double perimetros;
+};
+
+struct sxhmata {
 
 
-#define ELEMENTS 15
+};
 
-typedef struct{
-
-    int hp;
-    char kteo[11];// to teleutaio kteo poy perase
-    int cubism;
-    char marka[16];
-    char montelo[11];
-    char color[21];
-    double price;
-
-}car;
-
-
-
-void ReadCarValues(car *c);
 
 int main(){
 
-    car c1;
+
+    struct tetragwno t1;                //eisodos keimenou se string mesa se struct
+    strcpy(t1.name,"tetragwno 1");
+    printf("%s\n", t1.name);
 
 
-    printf("this function reads all values of a struct from the user \n");
-    ReadCarValues(&c1);
-}
+    printf("Dwse to mhkos: ");          //eisodos arithmitikwn timwn se metablhth se truct
+    scanf("%lf", &t1.mhkos);
+    printf("To mhkows einai %.2lf cm\n", t1.mhkos);
 
-//read values from the user
-//basic input for structs
-void ReadCarValues(car *c){
-
-    printf("give price: ");
-    //the way of numbers input scanf("%f", &(c->price))
-   scanf("%f", &(c->price));
-
-    printf("give hp: ");
-    scanf("%f", &(c->hp));
-
-    printf("give cubism: ");
-    scanf("%f", &(c->cubism));
-
-    // this is the way of characters input gets((*c).kteo)
-
-    while(getchar() != '\n');
-    printf("kteo:");
-    gets((*c).kteo);
-    printf("marka:");
-    gets((*c).marka);
-    printf("montelo:");
-    gets((*c).montelo);
-    printf("xroma:");
-    gets((*c).color);
 
 
 }
