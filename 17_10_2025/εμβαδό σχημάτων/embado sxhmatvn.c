@@ -19,12 +19,13 @@ int main(){
    int choice;
 
    do{
-   menu();
+   menu();// εμφανιζει το μενου καθε φορα που τελειωνει ενας υπολογισμος
 
    scanf("%d",&choice);
+   printf("\n");
 
-   switch (choice){
-    case 1:
+   switch (choice){// αναλογα με την επιλογη η switch με στελνει στην σωστη συναρτηση για καθε σχημα
+    case 1:        //η την εξοδο
     //καλω εμβαδο παραλληλογραμμο
     embado_parallhlogramo();
     break;
@@ -33,7 +34,7 @@ int main(){
     embado_kykloy();
     break;
     case 3:
-    //kalv embado trigvnoy
+    //kalw embado trigvnoy
     embado_trigonou();
     break;
     case 4:
@@ -44,7 +45,7 @@ int main(){
    return 0;
 }
 
-void menu(){// απλη εμφανιση του
+void menu(){// απλη εμφανιση του μενου
 
     printf("\n");
     printf("Epilexe ena sxhma:\n");
@@ -60,29 +61,29 @@ void embado_parallhlogramo(){
     double width;
     double embado;
 
-    lenght = thetikes_pleures("Dwse to mhkos: ");
-    width = thetikes_pleures("Dwse to platos: ");
+    lenght = thetikes_pleures("Dwse to mhkos: ");// βλεπω αν ειναι > 0 οι τιμες
+    width = thetikes_pleures("Dwse to platos: ");// βλεπω αν ειναι > 0 οι τιμες
 
     embado = width * lenght;
 
     if(width == lenght){
-        printf("To embado toy tetragwnou: ");
+        printf("To embado toy tetragwnou: ");// τετραγωνο
         format_print(&embado);
     }else{
-        printf("To embado toy parallhlogrmoy: ");
-        format_print(&embado);
+        printf("To embado toy parallhlogrmoy: ");// παραλληλογραμο
+        format_print(&embado);// καταλληλη εκτυπωση σε δεκαδικο η ακεραιο
     }
 }
 
 void embado_kykloy(){
     double r;
 
-    r = thetikes_pleures("Dwse thn aktina: ");
+    r = thetikes_pleures("Dwse thn aktina: ");// ελεγχος για θετικες τιμες
 
     double embado =  PI * pow(r,2.0);
 
         printf("To embado toy kykloy einai: ");
-        format_print(&embado);
+        format_print(&embado);// καταλληλη εκτυπωση σε δεκαδικο η ακεραιο
 }
 
 void embado_trigonou(){
@@ -90,13 +91,13 @@ void embado_trigonou(){
     double height;
     double embado;
 
-    base = thetikes_pleures("Dwse thn bash toy trigwnou:");
-    height = thetikes_pleures("Dwse to ypsos tou trigwnou: ");
+    base = thetikes_pleures("Dwse thn bash toy trigwnou:");// ελεγχος για θετικες τιμες
+    height = thetikes_pleures("Dwse to ypsos tou trigwnou: ");// ελεγχος για θετικες τιμες
 
     embado = (base * height)/2;
 
     printf("To embado toy trigvnou einai: ");
-    format_print(&embado);
+    format_print(&embado);// καταλληλη εκτυπωση σε δεκαδικο η ακεραιο
 }
 
 double thetikes_pleures(char *input_message){// sthn ypografh kai sthn dhlvsh thelei pointer
@@ -116,20 +117,20 @@ double thetikes_pleures(char *input_message){// sthn ypografh kai sthn dhlvsh th
 
 void dekadikoi_se_akeraious(double *a){
 
-    int akeraio_meros = floor(*a);
+    int akeraio_meros = floor(*a);              // χωριζω ακεραιο και δεκαδικο μερος
     double dekadiko_meros = *a - akeraio_meros;
 
-    if(dekadiko_meros == 0.0){
-        *a = (int)*a;
+    if(dekadiko_meros == 0.0){  // ελεγχος δεκαδικου μερους
+        *a = (int)*a;           // μετατροπη δεκαδικου σε
     }
 }
 
 void format_print(double *a){
 
     if (*a == (int)*a) {
-        printf("%d cm^2\n", (int)*a);
+        printf("%d cm^2\n", (int)*a);// αν ειναι ακεραιο βαζω %d
     } else {
-        printf("%.2lf cm^2\n", *a);
+        printf("%.2lf cm^2\n", *a);// σε δεκαδικο βαζω %lf
     }
 }
 
