@@ -7,7 +7,6 @@
 #define PI 3.14159
 
 void menu();
-
 void embado_parallhlogramo();
 void embado_kykloy();
 void embado_trigonou();
@@ -25,7 +24,7 @@ int main(){
    printf("\n");
 
    switch (choice){// αναλογα με την επιλογη η switch με στελνει στην σωστη συναρτηση για καθε σχημα
-    case 1:        //η την εξοδο
+    case 1:        //η την εξοδο απο το προγραμμα
     //καλω εμβαδο παραλληλογραμμο
     embado_parallhlogramo();
     break;
@@ -112,7 +111,6 @@ double thetikes_pleures(char *input_message){// sthn ypografh kai sthn dhlvsh th
     }while(pleura <= 0);
 
     return pleura;
-
 }
 
 void dekadikoi_se_akeraious(double *a){
