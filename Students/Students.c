@@ -1,30 +1,61 @@
 #include <stdio.h>
-#include "simpio.h"
-#include "genlib.h"
-#include "string.h"
+#include <stdlib.h>
+#include <math.h>
+#include <string.h>
 
-void InputData(char *namesOfStudents, int arraylen, int  *grades);
+#define MAX_NAME_LENGTH 30
+#define MAX_STUDENTS 100
 
+
+
+/*
+Απαιτήσεις:
+- Δήλωσε struct student με τα εξής πεδία:
+- char name[30]
+- int id
+- float grades[3] (π.χ. Μαθηματικά, Φυσική, Προγραμματισμός)
+- float average
+
+- Δημιούργησε πίνακα από student (μέχρι 100 μαθητές).
+
+- Υλοποίησε μενού επιλογών με τις εξής λειτουργίες:
+- Εισαγωγή νέου μαθητή (όνομα, id, βαθμοί)
+- Υπολογισμός μέσου όρου για κάθε μαθητή
+- Αναζήτηση μαθητή με βάση id
+- Εμφάνιση όλων των μαθητών ταξινομημένων κατά μέσο όρο (φθίνουσα)
+- Εύρεση του καλύτερου μαθητή
+- Εξαγωγή όλων των δεδομένων σε αρχείο .txt (προαιρετικά)
+
+- Χρησιμοποίησε συναρτήσεις για:
+- Εισαγωγή μαθητή
+- Υπολογισμό μέσου όρου
+- Αναζήτηση
+- Ταξινόμηση
+- Εμφάνιση
+
+Bonus Δυσκολία (προαιρετικά):
+- Χρησιμοποίησε δυναμική μνήμη (malloc) αντί για σταθερό πίνακα.
+- Υποστήριξε διαγραφή μαθητή με βάση id.
+- Υπολόγισε μέσο όρο ανά μάθημα για όλη την τάξη.
+
+*/
+typedef struct{
+    char name[MAX_NAME_LENGTH];
+    int id;
+    float grades[3];
+    float average;
+}student;
+
+typedef struct {
+    student students[100];
+    int counter;
+}classroom;
 
 int main(){
-    int arrayLen = 5;
-    char namesOfStudents[arrayLen];
-    int grades[arrayLen];
 
-    InputData(namesOfStudents, arrayLen, grades);
+
+
 
 }
 
 
-void InputData(char *namesOfStudents, int arrayLen, int *grades){
-
-    for(int i = 0; i< arrayLen; i++){
-        printf("Give the %d name: ", i+1);
-        scanf("%s",*(namesOfStudents + i) );
-
-        printf("Give %s's grade:", *(namesOfStudents + i) );
-        *(grades + i) = GetInteger();
-
-
-    }
-}
