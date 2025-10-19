@@ -1,13 +1,3 @@
-#include <stdio.h>
-#include <stdlib.h>
-#include <math.h>
-#include <string.h>
-
-#define MAX_NAME_LENGTH 30
-#define MAX_STUDENTS 100
-
-
-
 /*
 Απαιτήσεις:
 - Δήλωσε struct student με τα εξής πεδία:
@@ -37,8 +27,16 @@ Bonus Δυσκολία (προαιρετικά):
 - Χρησιμοποίησε δυναμική μνήμη (malloc) αντί για σταθερό πίνακα.
 - Υποστήριξε διαγραφή μαθητή με βάση id.
 - Υπολόγισε μέσο όρο ανά μάθημα για όλη την τάξη.
-
 */
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <math.h>
+#include <string.h>
+
+#define MAX_NAME_LENGTH 30
+#define MAX_STUDENTS 100
+
 typedef struct{
     char name[MAX_NAME_LENGTH];
     int id;
@@ -51,11 +49,90 @@ typedef struct {
     int counter;
 }classroom;
 
+void menu();
+void Eisagwgh_Mathiti(classroom *a);
+
 int main(){
+    int choice;
+    classroom c1 = {.counter = 0};// einai apla gia archlopoihsh anti na exv classroom c1 kai meta c1.counter = 0 einai san to int i = 0;
+
+    do{
+        menu();
+        do{
+            scanf("%d",&choice);
+            if(choice < 1 || choice > 7){
+                printf("Choice must be between 1 to 7\n");
+            }
+        }while (choice <1 || choice > 7);// elegxos epiloghw na einai mesa sta oria
 
 
-
-
+        switch(choice){// pairnei thn epilogh kai se paei sthn katallhlh synarthsh
+            case 1:
+                //kalw eisagvgh mathiti
+                Eisagwgh_Mathiti(&c1);
+            break;
+            case 2:
+                //kalw meso oro taxis
+            break;
+            case 3:
+                //kalw meso oro mathith
+            break;
+            case 4:
+                //kalw anazithsh mauhth
+            break;
+            case 5:
+                //Emfanisi Taxinomimenwn Mathitwn Me Mesw Oro (mia taxi poy epilegv)
+            break;
+            case 6:
+                //kalyteros mauhthw miaw taxis poy epilegv
+            break;
+            case 7:
+                //eisagvgh batmoy se enan mathiti
+            break;
+            case 8:
+                printf("Exodos");
+            break;
+        }
+    }while (choice != 8);
+    return 0;
 }
 
+void menu(){// apla probolh menou
+    printf("Epilexe Leitourgia\n");
+    printf("-------------------------------------------------------\n");
+    printf("1 - Eisagwgh Mathiti\n");
+    printf("2 - Ypologismos Mesou Orou Taxis\n");
+    printf("3 - Ypologismos Mesou Orou Mathith\n");
+    printf("4 - Anazitisi Mathiti\n");
+    printf("5 - Emfanisi Taxinomimenwn Mathitwn Me Mesw Oro\n");
+    printf("6 - Kaluteros Mathitis\n");
+    printf("7 - Eisagwgh bathmwn se enan mauhth\n");
+    printf("7 - Exodos");
+    printf("------>");
+}
 
+void Eisagwgh_Mathiti(classroom *a){
+    char temp_name[MAX_NAME_LENGTH];
+    int temp_id;
+    float temp_grades[3];
+    float temp_average;
+    char proigoymenoi_bathmoi;
+
+    if((a -> counter >= MAX_STUDENTS){ // to a->field = value einai to idio me to (*a).field = value
+        printf("H taxi einai gemath\n");
+    }else{
+        printf("Dwse to onoma toy mauhth: ");// δινουμε ονομα
+        scanf("%s",temp_name);
+        strcpy(a->students[a->counter].name,temp_name);
+
+        printf("Dwse id: ");
+        scanf("%d",&a->students[a->counter].id);
+
+        print("Yparxoyn progoymenoi bathmoi? Y or N");
+        scanf("%c",&proigoymenoi_bathmoi);
+        if(proigoymenoi_bathmoi == 'Y'){
+            //kalv eisagwgh bathmou
+        }
+        a->counter++;
+    }
+}
