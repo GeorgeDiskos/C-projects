@@ -107,7 +107,7 @@ void menu(){// apla probolh menou
     printf("4 - Anazitisi Mathiti\n");
     printf("5 - Emfanisi Taxinomimenwn Mathitwn Me Mesw Oro\n");
     printf("6 - Kaluteros Mathitis\n");
-    printf("7 - Eisagwgh bathmwn se enan mauhth\n");
+    printf("7 - Eisagwgh bathmwn se taxh\n");
     printf("7 - Exodos");
     printf("------>");
 }
@@ -133,7 +133,7 @@ void Eisagwgh_Mathiti(classroom *c){
         scanf(" %c",&proigoymenoi_bathmoi);
         if(proigoymenoi_bathmoi == 'Y'){
             //kalv eisagwgh bathmou
-            
+
         }
         c->counter++;
     }
