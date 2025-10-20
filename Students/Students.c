@@ -1,34 +1,3 @@
-/*
-Απαιτήσεις:
-- Δήλωσε struct student με τα εξής πεδία:
-- char name[30]
-- int id
-- float grades[3] (π.χ. Μαθηματικά, Φυσική, Προγραμματισμός)
-- float average
-
-- Δημιούργησε πίνακα από student (μέχρι 100 μαθητές).
-
-- Υλοποίησε μενού επιλογών με τις εξής λειτουργίες:
-- Εισαγωγή νέου μαθητή (όνομα, id, βαθμοί)
-- Υπολογισμός μέσου όρου για κάθε μαθητή
-- Αναζήτηση μαθητή με βάση id
-- Εμφάνιση όλων των μαθητών ταξινομημένων κατά μέσο όρο (φθίνουσα)
-- Εύρεση του καλύτερου μαθητή
-- Εξαγωγή όλων των δεδομένων σε αρχείο .txt (προαιρετικά)
-
-- Χρησιμοποίησε συναρτήσεις για:
-- Εισαγωγή μαθητή
-- Υπολογισμό μέσου όρου
-- Αναζήτηση
-- Ταξινόμηση
-- Εμφάνιση
-
-Bonus Δυσκολία (προαιρετικά):
-- Χρησιμοποίησε δυναμική μνήμη (malloc) αντί για σταθερό πίνακα.
-- Υποστήριξε διαγραφή μαθητή με βάση id.
-- Υπολόγισε μέσο όρο ανά μάθημα για όλη την τάξη.
-*/
-
 #include <stdio.h>
 #include <stdlib.h>
 #include <math.h>
@@ -51,7 +20,7 @@ typedef struct {
 
 void menu();
 void Eisagwgh_Mathiti(classroom *c);
-void Eisagwgh_Vathmwn(classroom *c, student *s);
+
 
 int main(){
     int choice;
@@ -61,10 +30,10 @@ int main(){
         menu();
         do{
             scanf("%d",&choice);
-            if(choice < 1 || choice > 7){
-                printf("Choice must be between 1 to 7\n");
+            if(choice < 1 || choice > 8){
+                printf("Choice must be between 1 to 8\n");
             }
-        }while (choice <1 || choice > 7);// elegxos epiloghw na einai mesa sta oria
+        }while (choice <1 || choice > 8);// elegxos epiloghw na einai mesa sta oria
 
 
         switch(choice){// pairnei thn epilogh kai se paei sthn katallhlh synarthsh
@@ -91,6 +60,9 @@ int main(){
                 //eisagvgh batmoy se enan mathiti
             break;
             case 8:
+
+            break;
+            case 9:
                 printf("Exodos");
             break;
         }
@@ -102,22 +74,22 @@ void menu(){// apla probolh menou
     printf("Epilexe Leitourgia\n");
     printf("-------------------------------------------------------\n");
     printf("1 - Eisagwgh Mathiti\n");
-    printf("2 - Ypologismos Mesou Orou Taxis\n");
-    printf("3 - Ypologismos Mesou Orou Mathith\n");
-    printf("4 - Anazitisi Mathiti\n");
-    printf("5 - Emfanisi Taxinomimenwn Mathitwn Me Mesw Oro\n");
-    printf("6 - Kaluteros Mathitis\n");
-    printf("7 - Eisagwgh bathmwn se taxh\n");
-    printf("7 - Exodos");
+    printf("2 - Eisagwgh Bathmwn se Mauhth\n");
+    printf("3 - Emfanish Stoixeiwn Mathhth\n");
+    printf("4 - Ypologismos Mesou Orou Mathith\n");
+    printf("5 - Eggrafh mathith se taxi\n")
+    printf("6 - Mesos oros taxis\n");
+    printf("7 - Tajinomish mathitwn me meso oro\n");
+    printf("8 - Kaluteros mathiths\n");
+  //printf("Exagwgh se arxeio\n"); isws to prosthesw argotera
+    printf("9 - Exodos");
     printf("------>");
 }
 
 void Eisagwgh_Mathiti(classroom *c){
     char temp_name[MAX_NAME_LENGTH];
     int temp_id;
-    float temp_grades[3];
-    float temp_average;
-    char proigoymenoi_bathmoi;
+
 
     if(c -> counter >= MAX_STUDENTS){ // to a->field = value einai to idio me to (*a).field = value
         printf("H taxi einai gemath\n");
@@ -128,13 +100,9 @@ void Eisagwgh_Mathiti(classroom *c){
 
         printf("Dwse id: ");
         scanf("%d",&c->students[c->counter].id);
-
-        printf("Yparxoyn progoymenoi bathmoi? Y or N");
-        scanf(" %c",&proigoymenoi_bathmoi);
-        if(proigoymenoi_bathmoi == 'Y'){
-            //kalv eisagwgh bathmou
-
-        }
         c->counter++;
+
+        printf("O neos mathitis prosteuhke me epituxeia.\n");
+        printf("----------------------------------------------\n");
     }
 }
