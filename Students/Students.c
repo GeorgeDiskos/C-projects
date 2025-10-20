@@ -50,7 +50,8 @@ typedef struct {
 }classroom;
 
 void menu();
-void Eisagwgh_Mathiti(classroom *a);
+void Eisagwgh_Mathiti(classroom *c);
+void Eisagwgh_Vathmwn(classroom *c, student *s);
 
 int main(){
     int choice;
@@ -111,28 +112,29 @@ void menu(){// apla probolh menou
     printf("------>");
 }
 
-void Eisagwgh_Mathiti(classroom *a){
+void Eisagwgh_Mathiti(classroom *c){
     char temp_name[MAX_NAME_LENGTH];
     int temp_id;
     float temp_grades[3];
     float temp_average;
     char proigoymenoi_bathmoi;
 
-    if((a -> counter >= MAX_STUDENTS){ // to a->field = value einai to idio me to (*a).field = value
+    if(c -> counter >= MAX_STUDENTS){ // to a->field = value einai to idio me to (*a).field = value
         printf("H taxi einai gemath\n");
     }else{
         printf("Dwse to onoma toy mauhth: ");// δινουμε ονομα
         scanf("%s",temp_name);
-        strcpy(a->students[a->counter].name,temp_name);
+        strcpy(c->students[c->counter].name,temp_name);
 
         printf("Dwse id: ");
-        scanf("%d",&a->students[a->counter].id);
+        scanf("%d",&c->students[c->counter].id);
 
-        print("Yparxoyn progoymenoi bathmoi? Y or N");
-        scanf("%c",&proigoymenoi_bathmoi);
+        printf("Yparxoyn progoymenoi bathmoi? Y or N");
+        scanf(" %c",&proigoymenoi_bathmoi);
         if(proigoymenoi_bathmoi == 'Y'){
             //kalv eisagwgh bathmou
+            
         }
-        a->counter++;
+        c->counter++;
     }
 }
