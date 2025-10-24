@@ -19,7 +19,7 @@ typedef struct {
     int current_class_index;
 } student;
 
-void Eisagwgh_Bathmwn(student *s, classroom *c);
+void Eisagwgh_Bathmwn(student *s);
 int Einai_Proaximos(student *s);
 void Proagogi(student *s);
 void Provoli_Stoixeiwn_Mathiti(student *s, classroom *c);

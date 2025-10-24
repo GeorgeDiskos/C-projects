@@ -2,9 +2,9 @@
 #include "Student.h"
 
 
-void Eisagwgh_Bathmwn(){
+void Eisagwgh_Bathmwn(student *s){
 
-
+    int choice;
 
 
 
