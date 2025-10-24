@@ -1,0 +1,27 @@
+student
+
+void Eisagwgh_Bathmwn(student *s, classroom *c);
+int Einai_Proaximos(student *s);
+void Proagogi(student *s);
+void Provoli_Stoixeiwn_Mathiti(student *s, classroom *c);
+void Enimerwsi_Stoixeiwn(student *s);
+void Katharismos_Bathmwn(student *s);
+
+classroom
+
+void Orismos_Mathimaton(classroom *c);
+void Prosthiki_Se_Taxi(classroom *c, student *s);
+void Afairesi_Apo_Taxi(classroom *c, int student_id);
+void Katharismos_Taxis(classroom *c);
+void Emfanisi_Olon_Ton_Mathiton(classroom *c);
+void Taxinomisi_Mathiton(classroom *c);
+void Kaluteros_Mathitis(classroom *c);
+
+school
+
+void Eggrafi_Sto_Sxoleio(student all_students[], int *total);
+void Diagrafi_Apo_Sxoleio(student all_students[], int *total, int id);
+student* Find_Student_By_ID(student all_students[], int total, int id);
+int Elegxos_Gia_Diplo_ID(student all_students[], int total, int id);
+void Afairesi_Apo_Oles_Taxeis(classroom *classes[], int num_classes, int id);
+void Eksagogi_Olon_Ton_Mathiton(student all_students[], int total);
