@@ -15,6 +15,7 @@ void dekadikoi_se_akeraious(double *a);
 void format_print(double *a);
 
 int main(){
+
    int choice;
 
    do{
