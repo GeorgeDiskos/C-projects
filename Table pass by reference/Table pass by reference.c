@@ -2,7 +2,7 @@
 #include <stdio.h>
 
 
-void readArray(int arr[], int len);
+void readArray(int loarr[], int len);
 void printArray(int arr[], int len);
 int main() {
     int len = 15;
